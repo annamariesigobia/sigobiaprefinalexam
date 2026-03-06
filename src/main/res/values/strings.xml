@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Sigbiaprefinal_exam</string>
+    <string name="annamarie">\@annamarie</string>
+    <string name="arrow">arrow</string>
+    <string name="loan">Loan</string>
+    <string name="moon">moon</string>
+    <string name="wallet">Wallet</string>
+    <string name="savings">Savings</string>
+    <string name="credit">Credit</string>
+    <string name="cards">Cards</string>
+    <string name="wallet_balance">Wallet balance</string>
+    <string name="cash_in">Cash In</string>
+    <string name="send">Send</string>
+</resources>
